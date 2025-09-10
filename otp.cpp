@@ -107,7 +107,7 @@ int main(int argc, char* argv[]) {
     }
 
     auto t_file_start = clock::now();
-    
+
     int fd = open(infile, O_RDONLY);
     if (fd < 0) { perror("open"); return 1; }
     struct stat st;
@@ -177,3 +177,4 @@ int main(int argc, char* argv[]) {
 
     return 0;
 }
+        // std::perror("pthread_create worker");
